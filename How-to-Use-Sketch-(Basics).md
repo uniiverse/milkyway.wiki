@@ -14,7 +14,7 @@ Double-click the text to reveal its styles in the sidebar. You may need to doubl
 ## 3. How to detect spacing between elements
 Hold down `OPT` and hover over the elements you wish to measure. Red lines and numbers should appear. 
 
-![Measurements](https://i.makeagif.com/media/7-14-2017/Efa5nv.gif)
+![Measurements](http://i.imgur.com/NhYPCGm.png)
 
 ## 4. How to export elements
 After selecting your element, go to the bottom right hand corner of your window. 
