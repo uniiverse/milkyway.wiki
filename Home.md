@@ -1,1 +1,1 @@
-Welcome to the milkyway wiki!
+# Welcome to the Milky Way, the design system and style guide designers use at Universe.
